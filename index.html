@@ -24,38 +24,73 @@
 <a class="skip" href="#projects">Skip to projects</a>
 
 <header class="top" id="top-bar">
-  <a class="brand" href="#top" aria-label="xdev200, back to top"><span class="brand-mark" aria-hidden="true">xd</span><span>xdev200</span></a>
-  <nav aria-label="Primary">
+  <a class="brand" href="#top" aria-label="xdev200, back to top">xdev200<span class="dot">.</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="primary-nav" aria-label="Primary">
+    <a href="#top" class="is-active">Home</a>
     <a href="#projects">Projects</a>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
-    <a class="nav-cta" href="#contact">Contact</a>
+    <a href="#contact">Connect</a>
   </nav>
+  <a class="dl-pill" href="Madhusudan-Das-Resume.pdf" download="Madhusudan-Das-Resume.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v5m-2.5-2.5L12 16l2.5-2.5"/></svg><span>Download Resume</span></a>
 </header>
 
 <main>
-<!-- HERO: pendulum -->
-<section class="pd pd-wipe-on" id="top" aria-label="Introduction">
-  <div class="pd-wipe" aria-hidden="true"></div>
-  <h1 class="pd-sr">Madhusudan Das, also known as xdev200: Vibe Coder, AI-Native Engineer and Software Engineer. Need an AI-native engineer? I'm xdev200.</h1>
-  <div class="pd-glow" aria-hidden="true"></div>
-  <div class="pd-lines" aria-hidden="true">
-    <p class="pd-line pd-q"><span data-q>Need a vibe coder?</span></p>
-    <p class="pd-line pd-a"><span data-a>I’m<br>xdev200.</span></p>
-  </div>
-  <div class="pd-shadow" aria-hidden="true"></div>
-  <canvas class="pd-canvas" aria-hidden="true"></canvas>
-  <span class="pd-grab" aria-hidden="true" title="Drag me"></span>
-  <div class="pd-foot">
-    <p class="pd-tag">Vibe Coder <i aria-hidden="true">·</i> AI-Native Engineer <i aria-hidden="true">·</i> Software Engineer</p>
-    <div class="pd-actions">
-      <a class="btn btn-primary" href="#projects">View my projects
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-      <a class="btn btn-ghost" href="#contact">Get in touch</a>
-      <a class="btn btn-ghost" href="Madhusudan-Das-Resume.pdf" download="Madhusudan-Das-Resume.pdf">Download resume <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
+<!-- HERO -->
+<section class="hero" id="top" aria-label="Introduction">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <svg class="deco deco-bolt" viewBox="0 0 200 300" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6c4"/><stop offset=".45" stop-color="#ffd23f"/><stop offset="1" stop-color="#d89a00"/></linearGradient>
+      <linearGradient id="bg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#b87600"/></linearGradient>
+    </defs>
+    <g class="bolt-shape">
+      <polygon points="118,6 22,168 92,168 62,294 180,116 108,116" fill="url(#bg2)" stroke="#fff3b0" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="112,28 46,150 104,150 84,248 156,126 94,126" fill="url(#bg1)"/>
+      <polygon points="112,28 70,106 100,60" fill="#fff" opacity=".55"/>
+    </g>
+  </svg>
+  <svg class="deco deco-code" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fa8ff"/><stop offset=".5" stop-color="#2f5bff"/><stop offset="1" stop-color="#0d1c6b"/></linearGradient></defs>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="url(#cg)" stroke-width="34"><path d="M96 42 32 100l64 58"/><path d="M224 42l64 58-64 58"/><path d="M186 22 134 178"/></g>
+      <g stroke="#fff" stroke-width="5" opacity=".5"><path d="M92 34 26 94"/><path d="M220 34l62 56"/><path d="M180 16 130 170"/></g>
+    </g>
+  </svg>
+
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="greet">Hey, I’m <b>Madhusudan</b></p>
+      <h1><span class="sr">Madhusudan Das, also known as xdev200: </span>Senior Software <span class="h1-l2">Engineer</span></h1>
+      <p class="sub">AI-native engineer and vibe coder shipping real products with AI coding agents: web, Android, iOS and Mac apps.</p>
+      <div class="hero-cta">
+        <a class="btn btn-yellow" href="#contact">Hire Me</a>
+        <a class="icon-btn" href="mailto:madhusudan707@gmail.com" aria-label="Email madhusudan707@gmail.com"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg></a>
+      </div>
+      <hr class="hero-rule">
+      <div class="glass">
+        <span class="glass-k"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>At a glance</span>
+        <p class="glass-t">8+ years building production frontends, 4+ of them in React.</p>
+        <p class="glass-f"><i aria-hidden="true"></i>Senior Software Engineer at Altimetrik</p>
+      </div>
     </div>
-    <p class="pd-hint" aria-hidden="true">Psst. Drag the tile.</p>
+
+    <div class="stage" aria-hidden="true">
+      <i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i>
+      <picture>
+        <source srcset="assets/avatar.webp" type="image/webp">
+        <img class="avatar" src="assets/avatar.png" alt="" width="864" height="1152" decoding="async" fetchpriority="high">
+      </picture>
+      <span class="chip c-html" style="--d:0s"><svg viewBox="0 0 32 32"><path d="M5 3h22l-2 22-9 4-9-4z" fill="#e44d26"/><path d="M16 5v22.6l7.2-3.2L24.8 5z" fill="#f16529"/><path d="M10 10h12l-.3 3.4H13.6l.3 3.3h7.4l-.6 6.4-4.7 1.4-4.7-1.4-.3-3.6h3.2l.2 1.8 1.6.5 1.6-.5.2-2.4h-7.2z" fill="#fff"/></svg></span>
+      <span class="chip c-css" style="--d:-1.2s"><svg viewBox="0 0 32 32"><path d="M5 3h22l-2 22-9 4-9-4z" fill="#1572b6"/><path d="M16 5v22.6l7.2-3.2L24.8 5z" fill="#33a9dc"/><path d="M10 10h12l-.3 3.4h-7.6l.3 3.3h7l-.6 6.4-4.8 1.4-4.8-1.4-.3-3.6h3.2l.2 1.8 1.7.5 1.7-.5.2-2.4h-7.4z" fill="#fff"/></svg></span>
+      <span class="chip c-js" style="--d:-2.4s"><svg viewBox="0 0 32 32"><rect x="3" y="3" width="26" height="26" rx="3" fill="#f7df1e"/><text x="27" y="26" text-anchor="end" font-family="Archivo,Arial,sans-serif" font-weight="900" font-size="14" fill="#0b1b5c">JS</text></svg></span>
+      <span class="chip c-react" style="--d:-.6s"><svg viewBox="0 0 32 32" fill="none" stroke="#61dafb" stroke-width="1.7"><ellipse cx="16" cy="16" rx="12.5" ry="4.8"/><ellipse cx="16" cy="16" rx="12.5" ry="4.8" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="12.5" ry="4.8" transform="rotate(120 16 16)"/><circle cx="16" cy="16" r="2.4" fill="#61dafb" stroke="none"/></svg></span>
+      <span class="chip c-node" style="--d:-1.8s"><svg viewBox="0 0 32 32"><path d="M16 2.5 28 9.3v13.4L16 29.5 4 22.7V9.3z" fill="#3c873a"/><path d="M16 2.5 28 9.3v13.4L16 29.5z" fill="#68a063"/><text x="16" y="21" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="900" font-size="12" fill="#fff">JS</text></svg></span>
+      <span class="chip c-ai" style="--d:-3s"><svg viewBox="0 0 32 32"><defs><linearGradient id="ai" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6c4"/><stop offset="1" stop-color="#ffd23f"/></linearGradient></defs><path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z" fill="url(#ai)"/><path d="M26 3l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="#fff"/></svg></span>
+    </div>
   </div>
 </section>
 
@@ -290,7 +325,6 @@
   </div>
 </footer>
 
-<script src="js/pendulum.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
