@@ -327,3 +327,8 @@ h2{font-weight:700;letter-spacing:-.035em;color:var(--paper)}
 .foot{background:#03071a;color:var(--muted);border-top:1px solid #f2f5ff1f}
 
 @media (max-width:900px){.timeline>li{grid-template-columns:1fr}}
+
+/* Odd last project card: center it on the 2-column desktop grid */
+@media (min-width:901px){
+  .grid>.card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 14px)}
+}
