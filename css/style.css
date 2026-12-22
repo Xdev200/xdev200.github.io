@@ -332,3 +332,10 @@ h2{font-weight:700;letter-spacing:-.035em;color:var(--paper)}
 @media (min-width:901px){
   .grid>.card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 14px)}
 }
+
+/* Hero role chip(s) */
+.role-chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;padding:0}
+.role-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 16px 8px 13px;border-radius:999px;border:1px solid #ffd23f66;background:linear-gradient(145deg,#f2f5ff24,#f2f5ff0d);backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3);box-shadow:0 8px 24px #00000033,inset 0 1px 0 #ffffff38,0 0 18px #ffd23f1f;font-size:13.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--paper);line-height:1.2;white-space:nowrap}
+.role-chip svg{color:var(--yellow);filter:drop-shadow(0 0 6px #ffd23f99);flex:none}
+@media (max-width:860px){.role-chips{margin-bottom:14px}}
+@media (max-width:480px){.role-chip{font-size:12.5px;padding:7px 14px 7px 11px}}
